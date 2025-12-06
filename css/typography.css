@@ -1,9 +1,9 @@
 /* ============================================
-   TYPOGRAPHY
+   TYPOGRAPHY - Justine's Style ♡
    ============================================ */
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Rubik', sans-serif;
     font-weight: 700;
     margin-bottom: 1rem;
     color: var(--text-color);
@@ -30,15 +30,15 @@ h2 {
 }
 
 h2::before {
-    content: '◆';
-    font-size: 0.8rem;
-    color: var(--accent-dark);
+    content: '✿';
+    font-size: 0.9rem;
+    color: var(--coral);
 }
 
 h3 {
     font-size: 1.35rem;
     margin-top: 1.25rem;
-    color: var(--accent-dark);
+    color: var(--navy);
     font-weight: 600;
 }
 
@@ -64,6 +64,6 @@ li {
 }
 
 li::marker {
-    color: var(--primary-color);
+    color: var(--teal);
     font-size: 1.2em;
 }

@@ -214,9 +214,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // ============================================
   // CAROUSEL FUNCTIONALITY
-  // ============================================
 
   function initCarousel(carouselId, dotsId) {
     const carousel = document.getElementById(carouselId);
@@ -305,8 +303,4 @@ document.addEventListener("DOMContentLoaded", function () {
     // Initial update
     updateActiveDot();
   }
-
-  // Initialize both carousels
-  initCarousel("summary-carousel", "summary-dots");
-  initCarousel("reflection-carousel", "reflection-dots");
 });
